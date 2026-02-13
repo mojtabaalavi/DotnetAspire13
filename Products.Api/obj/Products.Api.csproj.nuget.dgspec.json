@@ -1,0 +1,266 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Api\\Products.Api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\DotnetAspire13.ServiceDefaults\\DotnetAspire13.ServiceDefaults.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\DotnetAspire13.ServiceDefaults\\DotnetAspire13.ServiceDefaults.csproj",
+        "projectName": "DotnetAspire13.ServiceDefaults",
+        "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\DotnetAspire13.ServiceDefaults\\DotnetAspire13.ServiceDefaults.csproj",
+        "packagesPath": "C:\\Users\\MJ.Alavi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\DotnetAspire13.ServiceDefaults\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\MJ.Alavi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net10.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/bidone/_packaging/bdirect/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net10.0": {
+            "targetAlias": "net10.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net10.0": {
+          "targetAlias": "net10.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Api\\Products.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Api\\Products.Api.csproj",
+        "projectName": "Products.Api",
+        "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Api\\Products.Api.csproj",
+        "packagesPath": "C:\\Users\\MJ.Alavi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Api\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\MJ.Alavi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net10.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/bidone/_packaging/bdirect/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net10.0": {
+            "targetAlias": "net10.0",
+            "projectReferences": {
+              "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\DotnetAspire13.ServiceDefaults\\DotnetAspire13.ServiceDefaults.csproj": {
+                "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\DotnetAspire13.ServiceDefaults\\DotnetAspire13.ServiceDefaults.csproj"
+              },
+              "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\Products.Domain.csproj": {
+                "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\Products.Domain.csproj"
+              },
+              "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Infrastructure\\Products.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Infrastructure\\Products.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net10.0": {
+          "targetAlias": "net10.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\Products.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\Products.Domain.csproj",
+        "projectName": "Products.Domain",
+        "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\Products.Domain.csproj",
+        "packagesPath": "C:\\Users\\MJ.Alavi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\MJ.Alavi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net10.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/bidone/_packaging/bdirect/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net10.0": {
+            "targetAlias": "net10.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net10.0": {
+          "targetAlias": "net10.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Infrastructure\\Products.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Infrastructure\\Products.Infrastructure.csproj",
+        "projectName": "Products.Infrastructure",
+        "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Infrastructure\\Products.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\MJ.Alavi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\MJ.Alavi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net10.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://pkgs.dev.azure.com/bidone/_packaging/bdirect/nuget/v3/index.json": {}
+        },
+        "frameworks": {
+          "net10.0": {
+            "targetAlias": "net10.0",
+            "projectReferences": {
+              "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\Products.Domain.csproj": {
+                "projectPath": "C:\\Users\\MJ.Alavi\\source\\repos\\mojtabaalavi\\DotnetAspire13\\Products.Domain\\Products.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net10.0": {
+          "targetAlias": "net10.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

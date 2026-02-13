@@ -1,0 +1,21 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.0.2">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <UserSecretsId>3ff6a0cf-e60e-4f75-a5ce-6ffb2c3cc2b6</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Products.Api\Products.Api.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Aspire.Hosting.Docker" Version="13.0.2-preview.1.25603.5" />
+      <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="13.0.2" />
+      <PackageReference Include="Aspire.Hosting.Redis" Version="13.0.2" />
+    </ItemGroup>
+
+</Project>
